@@ -71,7 +71,7 @@
             "warning": 70,
             "critical": 90
         },
-        "on-click": "kitty -e sh -c btop"
+        "on-click": "alacritty -e sh -c btop"
     },
 
     /* Network – Wi‑Fi & Ethernet, with simple colour coding */

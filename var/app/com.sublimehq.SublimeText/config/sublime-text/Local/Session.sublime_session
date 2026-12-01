@@ -1,7 +1,12 @@
 {
 	"file_history":
 	[
+		"/home/necrofago/.config/waybar/style.css",
+		"/home/necrofago/.config/waybar/config.jsonc",
+		"/home/necrofago/.config/hypr/hyprland.lua",
 		"/home/necrofago/.zshrc",
+		"/home/necrofago/PKG/base_install/git.txt",
+		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/.zshrc",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/copy_files.sh",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/FlatpakInstall.sh",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh",
@@ -10,15 +15,12 @@
 		"/home/necrofago/.var/app/com.sublimehq.SublimeText/config/sublime-text/Packages/User/Dark-Material.sublime-theme",
 		"/home/necrofago/.var/app/com.sublimehq.SublimeText/config/sublime-text/Packages/One Dark Material - Theme/schemes/OneDark.tmTheme",
 		"/home/necrofago/.var/app/com.sublimehq.SublimeText/config/sublime-text/Packages/User/OneDark.sublime-color-scheme",
-		"/home/necrofago/.config/waybar/config.jsonc",
 		"/home/necrofago/.config/kitty/kitty.conf",
 		"/home/necrofago/.config/matugen/config.toml",
-		"/home/necrofago/.config/waybar/style.css",
 		"/home/necrofago/.var/app/com.sublimehq.SublimeText/config/sublime-text/Packages/Default/Preferences.sublime-settings",
 		"/home/necrofago/.var/app/com.sublimehq.SublimeText/config/sublime-text/Packages/User/Preferences.sublime-settings",
 		"/home/necrofago/.cosmo/dlopen-helper.c",
 		"/home/necrofago/.cosmo/dlopen-helper",
-		"/home/necrofago/.config/hypr/hyprland.lua",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/makepkg.conf",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/pacman.conf",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/grub",
@@ -29,8 +31,6 @@
 		"/home/necrofago/.config/hypr/colors.lua",
 		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/PosInstall",
 		"/home/necrofago/.bashrc",
-		"/home/necrofago/PKG/My-Projects/My_hyprland_lua/.zshrc",
-		"/home/necrofago/PKG/base_install/git.txt",
 		"/home/necrofago/.bash_profile",
 		"/home/necrofago/.config/keepassxc/keepassxc.ini",
 		"/home/necrofago/.config/qt6ct/qt6ct.conf",
@@ -136,7 +136,7 @@
 	"last_version": 4215,
 	"last_window_id": 17,
 	"log_indexing": false,
-	"next_update_check": 1795644708,
+	"next_update_check": 1796064847,
 	"settings":
 	{
 		"new_window_full_screen": false,
@@ -214,18 +214,20 @@
 			},
 			"file_history":
 			[
+				"/home/necrofago/.config/waybar/style.css",
+				"/home/necrofago/.config/waybar/config.jsonc",
+				"/home/necrofago/.config/hypr/hyprland.lua",
 				"/home/necrofago/.zshrc",
+				"/home/necrofago/PKG/base_install/git.txt",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/.zshrc",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/copy_files.sh",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/FlatpakInstall.sh",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh",
 				"/home/necrofago/.config/alacritty/alacritty.toml",
-				"/home/necrofago/.config/waybar/config.jsonc",
 				"/home/necrofago/.config/kitty/kitty.conf",
 				"/home/necrofago/.config/matugen/config.toml",
-				"/home/necrofago/.config/waybar/style.css",
 				"/home/necrofago/.cosmo/dlopen-helper.c",
 				"/home/necrofago/.cosmo/dlopen-helper",
-				"/home/necrofago/.config/hypr/hyprland.lua",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/makepkg.conf",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/pacman.conf",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/grub",
@@ -235,8 +237,6 @@
 				"/home/necrofago/.config/hypr/colors.lua",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/PosInstall",
 				"/home/necrofago/.bashrc",
-				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/.zshrc",
-				"/home/necrofago/PKG/base_install/git.txt",
 				"/home/necrofago/.bash_profile",
 				"/home/necrofago/.config/keepassxc/keepassxc.ini",
 				"/home/necrofago/.config/qt6ct/qt6ct.conf",
@@ -342,7 +342,7 @@
 			],
 			"find":
 			{
-				"height": 58.0
+				"height": 45.0
 			},
 			"find_in_files":
 			{
@@ -505,18 +505,20 @@
 			},
 			"file_history":
 			[
+				"/home/necrofago/.config/waybar/style.css",
+				"/home/necrofago/.config/waybar/config.jsonc",
+				"/home/necrofago/.config/hypr/hyprland.lua",
 				"/home/necrofago/.zshrc",
+				"/home/necrofago/PKG/base_install/git.txt",
+				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/.zshrc",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/copy_files.sh",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/FlatpakInstall.sh",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh",
 				"/home/necrofago/.config/alacritty/alacritty.toml",
-				"/home/necrofago/.config/waybar/config.jsonc",
 				"/home/necrofago/.config/kitty/kitty.conf",
 				"/home/necrofago/.config/matugen/config.toml",
-				"/home/necrofago/.config/waybar/style.css",
 				"/home/necrofago/.cosmo/dlopen-helper.c",
 				"/home/necrofago/.cosmo/dlopen-helper",
-				"/home/necrofago/.config/hypr/hyprland.lua",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/makepkg.conf",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/pacman.conf",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/grub",
@@ -526,8 +528,6 @@
 				"/home/necrofago/.config/hypr/colors.lua",
 				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/PosInstall",
 				"/home/necrofago/.bashrc",
-				"/home/necrofago/PKG/My-Projects/My_hyprland_lua/.zshrc",
-				"/home/necrofago/PKG/base_install/git.txt",
 				"/home/necrofago/.bash_profile",
 				"/home/necrofago/.config/keepassxc/keepassxc.ini",
 				"/home/necrofago/.config/qt6ct/qt6ct.conf",
@@ -633,7 +633,7 @@
 			],
 			"find":
 			{
-				"height": 58.0
+				"height": 45.0
 			},
 			"find_in_files":
 			{
@@ -710,7 +710,7 @@
 				]
 			},
 			"pinned_build_system": "",
-			"position": "0,1,0,0,0,0,0,1270,1389,1920,1080,0",
+			"position": "0,1,0,0,0,0,0,1270,689,1920,1080,0",
 			"project": "",
 			"replace":
 			{

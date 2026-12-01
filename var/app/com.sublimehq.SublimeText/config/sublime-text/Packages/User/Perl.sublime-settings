@@ -6,5 +6,6 @@
 		"ini",
 		"rasi",
 		"grub",
+		"txt",
 	],
 }
