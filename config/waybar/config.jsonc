@@ -44,7 +44,7 @@
         "interval": 30,
         "format": "   {percentage}% ",
         "tooltip-format": "{used:0.1f}G/{total:0.1f}G used",
-        "on-click": "io.missioncenter.MissionCenter"
+        "on-click": "missioncenter"
     },
 
     /* Clock – time */
@@ -52,7 +52,7 @@
         "interval": 60,
         "format": "   {:%H:%M} ",
         "tooltip": false,
-        "on-click": "org.gnome.clocks"
+        "on-click": "gnome-clocks"
     },
 
     /* Clock – date */
@@ -60,7 +60,7 @@
         "interval": 60,
         "format": "   {:%e %b %Y} ",
         "tooltip-format": "{:%e %B %Y}",
-        "on-click": "org.gnome.Calendar"
+        "on-click": "gnome-calendar"
     },
 
     /* CPU – shows load with colour thresholds and opens btop */
@@ -126,7 +126,7 @@
         "format-icons": {
             "default": [ " ", " "]
         },
-        "on-click": "org.pulseaudio.pavucontrol",
+        "on-click": "pavucontrol",
         "on-click-right": "pamixer -t"
     },
 

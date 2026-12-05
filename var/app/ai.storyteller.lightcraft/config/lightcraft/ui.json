@@ -142,7 +142,6 @@
     "displayWarning": false
   },
   "proofPaperInk": false,
-  "maskOverlay": true,
   "maskOverlayMode": "color",
   "maskOverlayColor": [
     230,
@@ -192,6 +191,9 @@
   "renamingComponent": null,
   "curveChannel": "parametric",
   "mixerMode": "hue",
+  "mixerTab": "mixer",
+  "mixerAdjust": "hsl",
+  "mixerGroup": "hue",
   "gradingMode": "3way",
   "tool": "",
   "brushSize": 0.04,
@@ -230,11 +232,13 @@
   },
   "navigator": true,
   "settings": {
-    "libraryPath": "/run/user/1000/doc/r4btC7owM2rAQVab8_UbEg/Imagens/My_LightCraft Library",
+    "libraryPath": "/home/necrofago/Imagens/My_LightCraft Library",
     "recentLibraries": [
+      "/home/necrofago/Imagens/My_LightCraft Library",
       "/run/user/1000/doc/r4btC7owM2rAQVab8_UbEg/Imagens/My_LightCraft Library"
     ],
     "recentLibrariesOpened": {
+      "/home/necrofago/Imagens/My_LightCraft Library": "2026-12-02T22:12:26",
       "/run/user/1000/doc/r4btC7owM2rAQVab8_UbEg/Imagens/My_LightCraft Library": "2026-11-26T20:57:29"
     },
     "atLaunch": "last",
@@ -306,7 +310,8 @@
       "briefly": "off"
     },
     "lightroomImport": "ask",
+    "reduceMotion": null,
     "lensDatabase": "accepted"
   },
-  "seenVersion": "0.21.1"
+  "seenVersion": "0.22.0"
 }

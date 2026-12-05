@@ -55,7 +55,7 @@ yay -S --needed --noconfirm nvidia-dkms nvidia-utils nvidia-settings opencl-nvid
 echo -e "${VERDE}[7/15] Instalando Hyprland...${SEM_COR}"
 sudo pacman  -S --needed --noconfirm \
     hyprland qt5-wayland qt6-wayland xdg-desktop-portal-hyprland \
-    hyprshot xdg-desktop-portal-gtk qt5ct qt6ct hyprpicker fcitx5-gtk fcitx5-qt
+    hyprshot xdg-desktop-portal-gtk qt5ct-kde qt6ct-kde hyprpicker fcitx5-gtk fcitx5-qt
 
 echo -e "${VERDE}[8/15] Instalando File Manager...${SEM_COR}"
 sudo pacman -S --needed --noconfirm \
@@ -72,11 +72,13 @@ sudo pacman -S --needed --noconfirm \
 
 echo -e "${VERDE}[11/15] Instalando Audio...${SEM_COR}"
 sudo pacman -S --needed --noconfirm \
-    pamixer pipewire pipewire-pulse alsa-utils
+    pamixer pipewire pipewire-pulse alsa-utils pavucontrol-gtk3
 
 echo -e "${VERDE}[12/15] Instalando Theming...${SEM_COR}"
-sudo pacman -S --needed --noconfirm \
-    adw-gtk-theme nwg-look papirus-icon-theme
+yay -S --needed --noconfirm \
+    adw-gtk-theme nwg-look papirus-icon-theme breeze-icons kvantum \
+    loupe masterpdfeditor amberol mission-center gnome-clocks \
+    gnome-calendar gnome-calculator brave-bin
 
 echo -e "${VERDE}[13/15] Instalando Apps (Parte 1)...${SEM_COR}"
 sudo pacman -S --needed --noconfirm \
@@ -125,7 +127,7 @@ sudo chown -R "${USER}":"${USER}" "$HOME/.zshrc" "$HOME/.config" "$HOME/.var"
 
     #########################   GRUB   ##############################
 echo -e "${VERDE}Atualizando o Grub...${SEM_COR}"
-sudo grub-mkconfig -o /boot/grub/grub.cfg
+sudo grub-mkconfig -o /boot/efi/grub/grub.cfg
 
     #########################   ZSH   ##############################
 echo -e "${VERDE}Configurando o ZSH como shell padrão...${SEM_COR}"

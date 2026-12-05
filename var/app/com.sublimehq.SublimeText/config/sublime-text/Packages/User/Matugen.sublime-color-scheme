@@ -1,0 +1,73 @@
+{
+  "name": "Matugen",
+  "variables": {
+    "bg": "#131314",
+    "bg_alt": "#1f2020",
+    "fg": "#e4e2e2",
+    "fg_muted": "#c2c7c9",
+    "primary": "#b8cace",
+    "secondary": "#c1c8c9",
+    "tertiary": "#dfc0af",
+    "error": "#ffb4ab"
+  },
+  "globals": {
+    "background": "var(bg)",
+    "foreground": "var(fg)",
+    "caret": "var(primary)",
+    "block_caret": "var(primary)",
+    "line_highlight": "var(bg_alt)",
+    "selection": "color(var(primary) alpha(0.25))",
+    "selection_border": "var(primary)",
+    "find_highlight": "var(tertiary)",
+    "find_highlight_foreground": "#3f2c20",
+    "gutter": "var(bg)",
+    "gutter_foreground": "var(fg_muted)",
+    "guide": "color(var(fg_muted) alpha(0.2))",
+    "active_guide": "color(var(primary) alpha(0.5))",
+    "brackets_foreground": "var(primary)",
+    "brackets_options": "underline"
+  },
+  "rules": [
+    {
+      "name": "Comment",
+      "scope": "comment",
+      "foreground": "var(fg_muted)",
+      "font_style": "italic"
+    },
+    {
+      "name": "String",
+      "scope": "string",
+      "foreground": "var(tertiary)"
+    },
+    {
+      "name": "Number & Constant",
+      "scope": "constant.numeric, constant.language, constant.character",
+      "foreground": "var(secondary)"
+    },
+    {
+      "name": "Keyword",
+      "scope": "keyword, storage.type, storage.modifier",
+      "foreground": "var(primary)"
+    },
+    {
+      "name": "Function & Method",
+      "scope": "entity.name.function, variable.function",
+      "foreground": "var(secondary)"
+    },
+    {
+      "name": "Class & Type",
+      "scope": "entity.name.type, entity.name.class, support.type",
+      "foreground": "var(tertiary)"
+    },
+    {
+      "name": "Variable & Parameter",
+      "scope": "variable, variable.parameter",
+      "foreground": "var(fg)"
+    },
+    {
+      "name": "Invalid",
+      "scope": "invalid",
+      "foreground": "var(error)"
+    }
+  ]
+}

@@ -65,6 +65,10 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd(" /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
   hl.exec_cmd("awww-daemon & swaync & udiskie & waybar & quickshell")
   hl.exec_cmd("awww restore")
+  hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+  hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+  hl.exec_cmd('gsettings set org.gnome.desktop.interface gtk-theme "adw-gtk3-dark"')
+  hl.exec_cmd('gsettings set org.gnome.desktop.interface color-scheme "prefer-dark"')
   --hl.exec_cmd("quickshell")
   --hl.exec_cmd("waybar & hyprpaper --restore & swaync & udiskie") -- Execute waybar, hyprpaper, firefox
   --hl.exec("once", "gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'")
@@ -80,7 +84,7 @@ end)
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
-hl.env("QT_QPA_PLATFORMTHEME", "qt5ct")
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 -- hl.env("GDK_BACKEND", "wayland,x11,*")
 hl.env("XDG_CURRENT_DESKTOP", "Hyprland")
 hl.env("XDG_SESSION_TYPE", "wayland")
@@ -316,7 +320,7 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
 
 hl.bind("ALT + T", hl.dsp.exec_cmd(fileManager))
 hl.bind("ALT + F", hl.dsp.exec_cmd("firefox"))
-hl.bind("ALT + B", hl.dsp.exec_cmd("com.brave.Browser"))
+hl.bind("ALT + B", hl.dsp.exec_cmd("brave"))
 hl.bind("ALT + D", hl.dsp.exec_cmd("darktable"))
 hl.bind("ALT + P", hl.dsp.exec_cmd("ai.storyteller.photocraft"))
 hl.bind("ALT + L", hl.dsp.exec_cmd("ai.storyteller.lightcraft"))
@@ -327,11 +331,11 @@ hl.bind("ALT + K", hl.dsp.exec_cmd("keepassxc"))
 hl.bind("ALT + space", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + SHIFT + CTRL + A", hl.dsp.exec_cmd("alacritty -e ~/PKG/Llamafile/Qwen3.5-0.8B-Q8_0.llamafile"))
 hl.bind("Print", hl.dsp.exec_cmd("alacritty -e hyprshot -m window -o ~/Imagens/Screenshot"))
-hl.bind("XF86Tools", hl.dsp.exec_cmd("io.bassi.Amberol"))
+hl.bind("XF86Tools", hl.dsp.exec_cmd("amberol"))
 hl.bind("XF86Search", hl.dsp.exec_cmd(menu))
-hl.bind("XF86Mail", hl.dsp.exec_cmd("librewolf"))
+hl.bind("XF86Mail", hl.dsp.exec_cmd("firefox"))
 hl.bind("XF86HomePage", hl.dsp.exec_cmd("com.brave.Browser"))
-hl.bind("XF86Calculator", hl.dsp.exec_cmd("org.gnome.Calculator"))
+hl.bind("XF86Calculator", hl.dsp.exec_cmd("gnome-calculator"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("alacritty -e hyprshot -m region -o ~/Imagens/Screenshot"))
 
 
@@ -440,7 +444,7 @@ hl.window_rule({
 hl.window_rule({
     name  = "Float Windows",
     size  = "1150 700",
-    match = { class = "it.mijorus.gearlever|vlc|nvidia-settings|solaar|com.transmissionbt.transmission|timeshift-gtk|alacritty|org.gnome.DiskUtility|io.bassi.Amberol|org.gnome.Calendar|xdg-desktop-portal-gtk|python3|org.pulseaudio.pavucontrol|Color Picker|Network|xdg-desktop-portal|xdg-desktop-portal-hyprland|xdg-desktop-portal-gnome|org.gnome.clocks|io.missioncenter.MissionCenter|pavucontrol-qt|nwg-look|org.keepassxc.KeePassXC|com.transmissionbt.transmission_66307_11535566" },
+    match = { class = "it.mijorus.gearlever|vlc|Alacritty|nvidia-settings|solaar|com.transmissionbt.transmission|timeshift-gtk|alacritty|org.gnome.DiskUtility|io.bassi.Amberol|org.gnome.Calendar|xdg-desktop-portal-gtk|python3|pavucontrol|Color Picker|Network|xdg-desktop-portal|xdg-desktop-portal-hyprland|xdg-desktop-portal-gnome|org.gnome.clocks|io.missioncenter.MissionCenter|pavucontrol-qt|nwg-look|org.keepassxc.KeePassXC|com.transmissionbt.transmission_66307_11535566" },
     float = true,
 })
 

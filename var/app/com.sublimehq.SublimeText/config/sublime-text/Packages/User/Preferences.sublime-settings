@@ -1,11 +1,11 @@
 {
 	"font_face": "JetBrainsMono Nerd Font Propo",
 	"font_size": 13,
-	"theme": "Default.sublime-theme",
+	"theme": "Adaptive.sublime-theme",
 	"ignored_packages":
 	[
 		"Vintage",
 	],
 	"index_files": true,
-	"color_scheme": "Packages/One Dark Material - Theme/schemes/OneDark.tmTheme",
+	"color_scheme": "Matugen.sublime-color-scheme",
 }

@@ -23,21 +23,21 @@ echo "Iniciando a instalação das aplicações..."
 # Lista de aplicações a serem instaladas (via Flatpak)
 # --------------------------------------------
 APPLICATIONS=(
-    "net.code_industry.MasterPDFEditor"
+    #"net.code_industry.MasterPDFEditor"
     #"org.libreoffice.LibreOffice"
     "com.stremio.Stremio"
-    "org.gnome.Loupe"
+    #"org.gnome.Loupe"
     "com.sublimehq.SublimeText"
     #"com.transmissionbt.Transmission"
     "org.freefilesync.FreeFileSync"
-    "io.missioncenter.MissionCenter"
-    "org.gnome.Calculator"
-    "org.gnome.Calendar"
-    "org.gnome.clocks"
-    "io.bassi.Amberol"
-    "org.pulseaudio.pavucontrol"
+    #"io.missioncenter.MissionCenter"
+    #"org.gnome.Calculator"
+    #"org.gnome.Calendar"
+    #"org.gnome.clocks"
+    #"io.bassi.Amberol"
+    #"org.pulseaudio.pavucontrol"
     #"it.mijorus.gearlever"
-    "com.brave.Browser"
+    #"com.brave.Browser"
     #"org.darktable.Darktable"
 )
 
@@ -50,6 +50,9 @@ for app in "${APPLICATIONS[@]}"; do
     echo "--------------------------------------------"
     flatpak install -y flathub "$app"
 done
+
+flatpak install flathub org.gtk.Gtk3theme.adw-gtk3 org.gtk.Gtk3theme.adw-gtk3-dark
+
 
 echo "--------------------------------------------"
 echo "Processo concluído com sucesso!"

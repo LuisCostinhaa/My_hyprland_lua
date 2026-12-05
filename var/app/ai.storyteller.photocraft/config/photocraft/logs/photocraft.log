@@ -1,8 +1,8 @@
-2026-11-25T22:14:43.691Z INFO  [main] photocraft::app_dirs: settings directory (Platform): Some("/home/necrofago/.var/app/ai.storyteller.photocraft/config/photocraft")
-2026-11-25T22:14:43.692Z INFO  [main] photocraft: PhotoCraft 0.24.0-rc.2 (9e518a5c5, 2026-11-25), log file /home/necrofago/.var/app/ai.storyteller.photocraft/config/photocraft/logs/photocraft.log
-2026-11-25T22:14:43.696Z INFO  [main] photocraft: presentation: autovsync, latency 1
-2026-11-25T22:14:43.696Z INFO  [main] photocraft: GPU startup: Plan { backend: Auto, env: None, reason: None, remember: false } (0.07 ms)
-2026-11-25T22:14:43.895Z WARN  [?] zbus::proxy: Failed to populate properties cache via GetAll: org.freedesktop.DBus.Error.ServiceUnknown: org.freedesktop.DBus.Error.ServiceUnknown. Property change streams will not produce values.
-2026-11-25T22:14:43.946Z INFO  [main] photocraft_ui_egui::canvas::gpu_canvas: gpu canvas: target Rgba8Unorm, max texture 32768, tile 8192, 16F canvas Budget, video memory unknown
-2026-11-25T22:14:43.946Z INFO  [main] photocraft::tablet: tablet pressure: not available on this display server (Some(Wayland))
-2026-11-25T22:14:43.998Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 50.9 ms on the cpu path: input 35.7, command 0.0, damage 0.0, composite 0.0, upload 0.0, gpu -, present -; refresh none 0 px
+2026-12-02T22:12:37.722Z INFO  [main] photocraft::app_dirs: settings directory (Platform): Some("/home/necrofago/.var/app/ai.storyteller.photocraft/config/photocraft")
+2026-12-02T22:12:37.723Z INFO  [main] photocraft: PhotoCraft 0.23.1 (45066c482, 2026-11-12), log file /home/necrofago/.var/app/ai.storyteller.photocraft/config/photocraft/logs/photocraft.log
+2026-12-02T22:12:37.749Z INFO  [main] photocraft: presentation: autovsync, latency 1
+2026-12-02T22:12:37.749Z INFO  [main] photocraft: GPU startup: Plan { backend: Auto, env: None, reason: None, remember: false } (3.21 ms)
+2026-12-02T22:12:37.960Z WARN  [?] zbus::proxy: Failed to populate properties cache via GetAll: org.freedesktop.DBus.Error.ServiceUnknown: org.freedesktop.DBus.Error.ServiceUnknown. Property change streams will not produce values.
+2026-12-02T22:12:37.962Z INFO  [file dialog probe] photocraft::file_dialog_probe: file dialog backends: Findings { libdbus: Some(true), file_chooser_portal: Some(true), zenity: true }
+2026-12-02T22:12:37.989Z INFO  [main] photocraft_ui_egui::canvas::gpu_canvas: gpu canvas: target Rgba8Unorm, max texture 32768, tile 8192, 16F canvas Budget, video memory unknown
+2026-12-02T22:12:37.991Z INFO  [main] photocraft::tablet: tablet pressure: not available on this display server (Some(Wayland))

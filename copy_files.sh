@@ -34,7 +34,6 @@ echo "→  Copying your personal shell & misc files..."
 
 declare -a USER_FILES=(
     ".zshrc"
-    ".zshenv"
     "Imagens/backgrounds"   # <-- your custom folder
 )
 
@@ -86,8 +85,11 @@ declare -a CFG_FOLDERS=(
     "btop"
     "fastfetch"
     "gtk-3.0"
+    "gtk-4.0"
     "hypr"
     "keepassxc"
+    "kitty"
+    "Kvantum"
     "matugen"
     "nwg-look"
     "pulse"
@@ -98,7 +100,6 @@ declare -a CFG_FOLDERS=(
     "swaync"
     "Thunar"
     "waybar"
-    "kitty"
     "xfce4"
     "xsettingsd"
     "waypaper"
