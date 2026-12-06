@@ -163,12 +163,12 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/base_install/git.txt" added="2026-10-13T18:16:38.364627Z" modified="2026-11-25T22:13:51.129734Z" visited="2026-10-13T18:16:38.364628Z">
+  <bookmark href="file:///home/necrofago/PKG/base_install/git.txt" added="2026-10-13T18:16:38.364627Z" modified="2026-12-05T16:49:20.670601Z" visited="2026-10-13T18:16:38.364628Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/plain"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-11-25T22:13:51.129733Z" count="6"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:49:20.670600Z" count="7"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -203,12 +203,12 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/FlatpakInstall.sh" added="2026-10-14T09:49:01.168235Z" modified="2026-12-05T16:37:22.193466Z" visited="2026-10-14T09:49:01.168236Z">
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/FlatpakInstall.sh" added="2026-10-14T09:49:01.168235Z" modified="2026-12-06T15:57:03.644706Z" visited="2026-10-14T09:49:01.168236Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-shellscript"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:37:22.193465Z" count="17"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T15:57:03.644705Z" count="19"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -273,22 +273,22 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh" added="2026-10-14T17:08:37.017580Z" modified="2026-12-05T16:25:40.535018Z" visited="2026-10-14T17:08:37.017581Z">
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh" added="2026-10-14T17:08:37.017580Z" modified="2026-12-06T15:57:07.145838Z" visited="2026-10-14T17:08:37.017581Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-shellscript"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:25:40.535016Z" count="36"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T15:57:07.145837Z" count="38"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/copy_files.sh" added="2026-10-14T19:19:57.703775Z" modified="2026-12-05T16:37:21.073011Z" visited="2026-10-14T19:19:57.703776Z">
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/copy_files.sh" added="2026-10-14T19:19:57.703775Z" modified="2026-12-05T16:40:02.646815Z" visited="2026-10-14T19:19:57.703776Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-shellscript"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:37:21.073010Z" count="19"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:40:02.646814Z" count="20"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -653,12 +653,12 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/.zshrc" added="2026-10-15T20:36:36.336303Z" modified="2026-12-05T16:25:11.896323Z" visited="2026-10-15T20:36:36.336304Z">
+  <bookmark href="file:///home/necrofago/.zshrc" added="2026-10-15T20:36:36.336303Z" modified="2026-12-05T23:15:48.277606Z" visited="2026-10-15T20:36:36.336304Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="application/octet-stream"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:25:11.896322Z" count="21"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T23:15:48.277605Z" count="22"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -943,12 +943,12 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/.config/gtk-3.0/settings.ini" added="2026-10-21T21:25:27.608577Z" modified="2026-12-05T14:25:21.382065Z" visited="2026-10-21T21:25:27.608577Z">
+  <bookmark href="file:///home/necrofago/.config/gtk-3.0/settings.ini" added="2026-10-21T21:25:27.608577Z" modified="2026-12-06T11:36:51.996746Z" visited="2026-10-21T21:25:27.608577Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="application/octet-stream"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T14:25:21.382064Z" count="7"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T11:36:51.996745Z" count="8"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -1613,12 +1613,12 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/base_install/01_PosInstall" added="2026-12-02T22:13:33.666322Z" modified="2026-12-02T22:13:33.666324Z" visited="2026-12-02T22:13:33.666322Z">
+  <bookmark href="file:///home/necrofago/PKG/base_install/01_PosInstall" added="2026-12-02T22:13:33.666322Z" modified="2026-12-06T15:57:05.266758Z" visited="2026-12-02T22:13:33.666322Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="application/octet-stream"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-02T22:13:33.666323Z" count="1"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T15:57:05.266757Z" count="4"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -1703,12 +1703,12 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/.config/gtk-3.0/gtk.css" added="2026-12-04T21:40:43.815290Z" modified="2026-12-05T14:24:54.645319Z" visited="2026-12-04T21:40:43.815290Z">
+  <bookmark href="file:///home/necrofago/.config/gtk-3.0/gtk.css" added="2026-12-04T21:40:43.815290Z" modified="2026-12-06T11:36:52.959917Z" visited="2026-12-04T21:40:43.815290Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/css"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T14:24:54.645318Z" count="5"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T11:36:52.959915Z" count="6"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -1889,6 +1889,26 @@
         <mime:mime-type type="application/octet-stream"/>
         <bookmark:applications>
           <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T14:35:53.166670Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/Win_Manager/My_hyprland_lua_2026-10-15/.zshenv" added="2026-12-05T16:39:50.151350Z" modified="2026-12-05T16:39:50.151353Z" visited="2026-12-05T16:39:50.151350Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:39:50.151351Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///run/user/1000/doc/6UPFM6SA1chqfDQarYKJxw/config.ini" added="2026-12-06T15:49:29.576800Z" modified="2026-12-06T15:52:56.949806Z" visited="2026-12-06T15:49:29.576800Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T15:52:56.949804Z" count="2"/>
         </bookmark:applications>
       </metadata>
     </info>

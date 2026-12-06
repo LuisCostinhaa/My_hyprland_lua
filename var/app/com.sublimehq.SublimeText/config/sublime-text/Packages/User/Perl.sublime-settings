@@ -3,10 +3,10 @@
 	[
 		"PosInstall",
 		"conf",
-		"ini",
 		"rasi",
 		"grub",
 		"txt",
 		"01_PosInstall",
+		"ini",
 	],
 }

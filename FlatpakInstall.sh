@@ -51,8 +51,16 @@ for app in "${APPLICATIONS[@]}"; do
     flatpak install -y flathub "$app"
 done
 
+# --------------------------------------------
+# cofigurações
+# --------------------------------------------
 flatpak install flathub org.gtk.Gtk3theme.adw-gtk3 org.gtk.Gtk3theme.adw-gtk3-dark
-
+flatpak override --user --env=GDK_DPI_SCALE=1.2 org.freefilesync.FreeFileSync
+flatpak override --user \
+  --filesystem=xdg-config/gtk-3.0:ro \
+  --filesystem=xdg-config/gtk-4.0:ro \
+  --filesystem=~/.themes:ro \
+  --filesystem=xdg-data/themes:ro
 
 echo "--------------------------------------------"
 echo "Processo concluído com sucesso!"

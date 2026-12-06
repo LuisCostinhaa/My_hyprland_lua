@@ -25,7 +25,8 @@ echo "===  Starting backup of configuration files  ==="
 mkdir -p \
     "$DEST_DIR/config" \
     "$DEST_DIR/var/app" \
-    "$DEST_DIR/ly"
+    "$DEST_DIR/ly" \
+    "$DEST_DIR/themes"
 
 # ──────────────────────────────────────────────────────────────────────
 #  3. Copy user‑specific files
@@ -115,7 +116,7 @@ for folder in "${CFG_FOLDERS[@]}"; do
 done
 
 # ──────────────────────────────────────────────────────────────────────
-# 7. Mirror the contents of ~/.config (only the folders you listed)
+# 7. Mirror the contents of ~/.var (only the folders you listed)
 # ──────────────────────────────────────────────────────────────────────
 echo "→  Copying selected folders from ~/.var …"
 
@@ -136,7 +137,26 @@ for folder in "${CFG_FOLDERS[@]}"; do
 done
 
 # ──────────────────────────────────────────────────────────────────────
-# 8. Copy any lone configuration files you listed explicitly
+# 8. Mirror the contents of ~/.themes (only the folders you listed)
+# ──────────────────────────────────────────────────────────────────────
+echo "→  Copying selected folders from ~/.themes …"
+
+# The folders you actually want to back up – feel free to add/remove
+declare -a CFG_FOLDERS=(
+    "adw-gtk3-dark"
+)
+
+# Create destination sub‑folders first (so `rsync` can use them)
+for folder in "${CFG_FOLDERS[@]}"; do
+    [[ -d "$HOME/.themes/$folder" ]] || { echo "⚠️  $folder not found – skipping"; continue; }
+
+    mkdir -p "$DEST_DIR/themes/$folder"
+    # Preserve everything – links, timestamps, permissions
+    rsync -a "$HOME/.themes/$folder/." "$DEST_DIR/themes/$folder/"
+done
+
+# ──────────────────────────────────────────────────────────────────────
+# 9. Copy any lone configuration files you listed explicitly
 # ──────────────────────────────────────────────────────────────────────
 echo "→  Copying any extra files from ~/.config …"
 
@@ -152,7 +172,7 @@ for f in "${EXTRA_FILES[@]}"; do
 done
 
 # ──────────────────────────────────────────────────────────────────────
-# 9. Restore the ownership to your user (no more root:root files!)
+# 10. Restore the ownership to your user (no more root:root files!)
 # ──────────────────────────────────────────────────────────────────────
 echo "→  Fixing ownership / permissions…"
 

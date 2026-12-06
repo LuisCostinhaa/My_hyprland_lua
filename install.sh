@@ -42,7 +42,7 @@ else
 fi
 
 echo -e "${VERDE}[5/15] Instalando Base...${SEM_COR}"
-sudo pacman -S --needed --noconfirm \
+yay -S --needed --noconfirm \
     bash-completion mtools linux-headers nano rsync \
     dash lsd ntfs-3g gvfs 7zip jq unzip gvfs-mtp xdg-user-dirs swaync \
     polkit-gnome udiskie sg3_utils smartmontools efitools ntfsprogs 
@@ -53,25 +53,25 @@ yay -S --needed --noconfirm nvidia-dkms nvidia-utils nvidia-settings opencl-nvid
     cuda cudnn darktable-git
 
 echo -e "${VERDE}[7/15] Instalando Hyprland...${SEM_COR}"
-sudo pacman  -S --needed --noconfirm \
+yay -S --needed --noconfirm \
     hyprland qt5-wayland qt6-wayland xdg-desktop-portal-hyprland \
     hyprshot xdg-desktop-portal-gtk qt5ct-kde qt6ct-kde hyprpicker fcitx5-gtk fcitx5-qt
 
 echo -e "${VERDE}[8/15] Instalando File Manager...${SEM_COR}"
-sudo pacman -S --needed --noconfirm \
+yay -S --needed --noconfirm \
     thunar thunar-archive-plugin thunar-volman tumbler ffmpegthumbnailer 
 
 echo -e "${VERDE}[9/15] Instalando Zsh...${SEM_COR}"
-sudo pacman -S --needed --noconfirm \
+yay -S --needed --noconfirm \
     zsh zsh-autosuggestions zsh-syntax-highlighting 
 
 echo -e "${VERDE}[10/15] Instalando Fonts...${SEM_COR}"
-sudo pacman -S --needed --noconfirm \
+yay -S --needed --noconfirm \
     ttf-jetbrains-mono-nerd noto-fonts noto-fonts-cjk noto-fonts-emoji \
     ttf-dejavu ttf-liberation terminus-font
 
 echo -e "${VERDE}[11/15] Instalando Audio...${SEM_COR}"
-sudo pacman -S --needed --noconfirm \
+yay -S --needed --noconfirm \
     pamixer pipewire pipewire-pulse alsa-utils pavucontrol-gtk3
 
 echo -e "${VERDE}[12/15] Instalando Theming...${SEM_COR}"
@@ -81,7 +81,7 @@ yay -S --needed --noconfirm \
     gnome-calendar gnome-calculator brave-bin
 
 echo -e "${VERDE}[13/15] Instalando Apps (Parte 1)...${SEM_COR}"
-sudo pacman -S --needed --noconfirm \
+yay -S --needed --noconfirm \
     gnome-disk-utility xarchiver meld alacritty fastfetch ufw ly cmatrix \
     btop firefox keepassxc android-file-transfer flatpak rofi awww kitty
 
@@ -101,6 +101,7 @@ xdg-user-dirs-update
 [ -d "backgrounds" ] && mkdir -p ~/Imagens/backgrounds && cp -r backgrounds/* ~/Imagens/backgrounds
 [ -d "fonts" ] && sudo mkdir -p /usr/local/share/fonts && sudo cp -r fonts/* /usr/local/share/fonts/
 [ -d "var" ] && sudo mkdir -p ~/.var && sudo cp -r var/* ~/.var
+[ -d "var" ] && sudo mkdir -p ~/.themes && sudo cp -r themes/* ~/.themes
 [ -d "ly" ] && sudo mkdir -p ~/etc/ly && sudo cp -r ly/* /etc/ly
 [ -f "makepkg.conf" ] && sudo cp makepkg.conf /etc/
 [ -f "vconsole.conf" ] && sudo cp vconsole.conf /etc/
