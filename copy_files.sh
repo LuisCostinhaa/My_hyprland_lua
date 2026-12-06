@@ -25,7 +25,7 @@ echo "===  Starting backup of configuration files  ==="
 mkdir -p \
     "$DEST_DIR/config" \
     "$DEST_DIR/var/app" \
-    "$DEST_DIR/ly" \
+    "$DEST_DIR/greetd" \
     "$DEST_DIR/themes"
 
 # ──────────────────────────────────────────────────────────────────────
@@ -67,12 +67,12 @@ for src in "${SYS_FILES[@]}"; do
 done
 
 # ──────────────────────────────────────────────────────────────────────
-# 5. Copy the ly theme (if it exists)
+# 5. Copy the greetd theme (if it exists)
 # ──────────────────────────────────────────────────────────────────────
-if [[ -d "/etc/ly" ]]; then
-    echo "→  Copying the ly theme…"
-    sudo cp -a "/etc/ly/config.ini" \
-        "$DEST_DIR/ly"
+if [[ -d "/etc/greetd" ]]; then
+    echo "→  Copying the greetd theme…"
+    sudo cp -a "/etc/greetd/config.toml" \
+        "$DEST_DIR/greetd"
 fi
 
 # ──────────────────────────────────────────────────────────────────────

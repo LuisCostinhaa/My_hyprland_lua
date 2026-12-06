@@ -273,22 +273,22 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh" added="2026-10-14T17:08:37.017580Z" modified="2026-12-06T15:57:07.145838Z" visited="2026-10-14T17:08:37.017581Z">
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/install.sh" added="2026-10-14T17:08:37.017580Z" modified="2026-12-06T19:13:31.823009Z" visited="2026-10-14T17:08:37.017581Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-shellscript"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T15:57:07.145837Z" count="38"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T19:13:31.823008Z" count="39"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/copy_files.sh" added="2026-10-14T19:19:57.703775Z" modified="2026-12-05T16:40:02.646815Z" visited="2026-10-14T19:19:57.703776Z">
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua/copy_files.sh" added="2026-10-14T19:19:57.703775Z" modified="2026-12-06T19:12:31.519935Z" visited="2026-10-14T19:19:57.703776Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-shellscript"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-05T16:40:02.646814Z" count="20"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T19:12:31.519934Z" count="21"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -1623,22 +1623,22 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua_Noctalia/config/hypr/hyprland.lua" added="2026-12-03T14:29:37.115583Z" modified="2026-12-03T14:29:37.115585Z" visited="2026-12-03T14:29:37.115583Z">
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua_Noctalia/config/hypr/hyprland.lua" added="2026-12-03T14:29:37.115583Z" modified="2026-12-06T17:36:18.499805Z" visited="2026-12-03T14:29:37.115583Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-lua"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-03T14:29:37.115584Z" count="1"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T17:36:18.499803Z" count="2"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua_Noctalia/install.sh" added="2026-12-03T14:29:39.466979Z" modified="2026-12-03T14:32:18.249133Z" visited="2026-12-03T14:29:39.466980Z">
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua_Noctalia/install.sh" added="2026-12-03T14:29:39.466979Z" modified="2026-12-06T17:35:34.401544Z" visited="2026-12-03T14:29:39.466980Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/x-shellscript"/>
         <bookmark:applications>
-          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-03T14:32:18.249132Z" count="2"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T17:35:34.401543Z" count="3"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -1909,6 +1909,36 @@
         <mime:mime-type type="application/octet-stream"/>
         <bookmark:applications>
           <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T15:52:56.949804Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///run/media/necrofago/09be3e56-fba5-4b27-8c95-2d74af8efe39/@/etc/greetd/config.toml" added="2026-12-06T18:58:33.066521Z" modified="2026-12-06T19:13:07.442457Z" visited="2026-12-06T18:58:33.066522Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/toml"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T19:13:07.442456Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/necrofago/PKG/My-Projects/My_hyprland_lua_Noctalia/FlatpakInstall.sh" added="2026-12-06T18:58:35.693494Z" modified="2026-12-06T18:58:35.693497Z" visited="2026-12-06T18:58:35.693494Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T18:58:35.693495Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///run/user/1000/doc/8ufklk3AEU19Ua_fIb_tLQ/config.toml" added="2026-12-06T19:09:55.114922Z" modified="2026-12-06T19:09:55.114925Z" visited="2026-12-06T19:09:55.114922Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/toml"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-12-06T19:09:55.114923Z" count="1"/>
         </bookmark:applications>
       </metadata>
     </info>

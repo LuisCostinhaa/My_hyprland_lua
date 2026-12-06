@@ -82,11 +82,11 @@ yay -S --needed --noconfirm \
 
 echo -e "${VERDE}[13/15] Instalando Apps (Parte 1)...${SEM_COR}"
 yay -S --needed --noconfirm \
-    gnome-disk-utility xarchiver meld alacritty fastfetch ufw ly cmatrix \
+    gnome-disk-utility xarchiver meld alacritty fastfetch ufw noctalia-greeter cmatrix \
     btop firefox keepassxc android-file-transfer flatpak rofi awww kitty
 
 echo -e "${VERDE}[14/15] Enable Service...${SEM_COR}"
-sudo systemctl enable ly@tty1.service
+sudo systemctl enable greetd.service
 sudo systemctl enable --now fstrim.timer
 sudo systemctl enable ufw.service
 sudo systemctl start ufw.service
@@ -102,7 +102,7 @@ xdg-user-dirs-update
 [ -d "fonts" ] && sudo mkdir -p /usr/local/share/fonts && sudo cp -r fonts/* /usr/local/share/fonts/
 [ -d "var" ] && sudo mkdir -p ~/.var && sudo cp -r var/* ~/.var
 [ -d "var" ] && sudo mkdir -p ~/.themes && sudo cp -r themes/* ~/.themes
-[ -d "ly" ] && sudo mkdir -p ~/etc/ly && sudo cp -r ly/* /etc/ly
+[ -d "greetd" ] && sudo mkdir -p ~/etc/greetd && sudo cp -r greetd/* /etc/greetd
 [ -f "makepkg.conf" ] && sudo cp makepkg.conf /etc/
 [ -f "vconsole.conf" ] && sudo cp vconsole.conf /etc/
 [ -f "grub" ] && sudo cp grub /etc/default/
