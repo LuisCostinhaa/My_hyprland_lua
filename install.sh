@@ -76,8 +76,8 @@ yay -S --needed --noconfirm \
 
 echo -e "${VERDE}[12/15] Instalando Theming...${SEM_COR}"
 yay -S --needed --noconfirm \
-    adw-gtk-theme nwg-look papirus-icon-theme breeze-icons kvantum \
-    loupe masterpdfeditor amberol mission-center gnome-clocks \
+    adw-gtk-theme nwg-look papirus-icon-theme breeze-icons \
+    loupe masterpdfeditor-free amberol mission-center gnome-clocks \
     gnome-calendar gnome-calculator brave-bin
 
 echo -e "${VERDE}[13/15] Instalando Apps (Parte 1)...${SEM_COR}"
@@ -96,6 +96,7 @@ echo -e "${VERDE}[15/15] Movendo arquivos de configuração e aplicando permiss�
 
     #########################   Atualizar pastas locais    ##############################
 xdg-user-dirs-update
+papirus-folders -C bluegrey --theme Papirus-Dark
 
     #########################   Cópia segura de recursos globais   ##############################
 [ -d "backgrounds" ] && mkdir -p ~/Imagens/backgrounds && cp -r backgrounds/* ~/Imagens/backgrounds

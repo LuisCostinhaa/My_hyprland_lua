@@ -1,5 +1,5 @@
 [Default Applications]
-application/pdf=net.code_industry.MasterPDFEditor.desktop
+application/pdf=masterpdfeditor4.desktop
 image/png=org.gnome.Loupe.desktop
 image/jpeg=org.gnome.Loupe.desktop
 application/x-zerosize=com.sublimehq.SublimeText.desktop
@@ -7,7 +7,7 @@ application/octet-stream=com.sublimehq.SublimeText.desktop
 video/mp4=firefox.desktop
 
 [Added Associations]
-application/pdf=net.code_industry.MasterPDFEditor.desktop;
+application/pdf=masterpdfeditor4.desktop;net.code_industry.MasterPDFEditor.desktop;
 image/png=org.gnome.Loupe.desktop;
 image/jpeg=gmic_qt.desktop;ai.storyteller.photocraft.desktop;org.gnome.Loupe.desktop;
 text/x-shellscript=com.sublimehq.SublimeText.desktop;
